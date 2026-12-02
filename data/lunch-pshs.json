@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "lunch",
-  "generated_at": "2026-11-30T23:55:35.067222Z",
+  "generated_at": "2026-12-02T08:31:05.032278Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1037,24 +1037,9 @@
     {
       "date": "2026-10-26",
       "items": [
-        "Buffalo Chicken Dipper w/ Garlic Toast",
-        "Fresh Baby Carrots",
-        "Seasoned Steamed Mixed Vegetables",
-        "Red Delicious Apple",
-        "Cinnamon Applesauce",
         "Cheeseburger on a Bun"
       ],
       "sections": [
-        {
-          "title": "Homestyle",
-          "items": [
-            "Buffalo Chicken Dipper w/ Garlic Toast",
-            "Fresh Baby Carrots",
-            "Seasoned Steamed Mixed Vegetables",
-            "Red Delicious Apple",
-            "Cinnamon Applesauce"
-          ]
-        },
         {
           "title": "Fan Favorite",
           "items": [
@@ -1066,24 +1051,9 @@
     {
       "date": "2026-10-27",
       "items": [
-        "Beef Burrito Bowl",
-        "Seasoned Refried Beans",
-        "Pickled Bell Peppers & Carrots",
-        "Citrusy Mandarin Oranges",
-        "Fresh Petite Banana",
         "Corn Dog Nuggets"
       ],
       "sections": [
-        {
-          "title": "Homestyle",
-          "items": [
-            "Beef Burrito Bowl",
-            "Seasoned Refried Beans",
-            "Pickled Bell Peppers & Carrots",
-            "Citrusy Mandarin Oranges",
-            "Fresh Petite Banana"
-          ]
-        },
         {
           "title": "Fan Favorite",
           "items": [
@@ -1095,24 +1065,9 @@
     {
       "date": "2026-10-28",
       "items": [
-        "Sweet and Sour Chicken w/ Rice",
-        "Fresh Baby Carrots",
-        "Seasoned Steamed Golden Corn",
-        "Red Delicious Apple",
-        "Applesauce",
         "Crispy Spicy Chicken Patty Sandwich"
       ],
       "sections": [
-        {
-          "title": "Homestyle",
-          "items": [
-            "Sweet and Sour Chicken w/ Rice",
-            "Fresh Baby Carrots",
-            "Seasoned Steamed Golden Corn",
-            "Red Delicious Apple",
-            "Applesauce"
-          ]
-        },
         {
           "title": "Fan Favorite",
           "items": [
@@ -1124,24 +1079,9 @@
     {
       "date": "2026-10-29",
       "items": [
-        "Bosco Sticks w/Dipping Sauce",
-        "Fresh Cucumber Slices",
-        "Honey Glazed Carrots",
-        "Golden Delicious Apple",
-        "Tropical Pineapple Tidbits",
         "Breaded Chicken Sandwich"
       ],
       "sections": [
-        {
-          "title": "Homestyle",
-          "items": [
-            "Bosco Sticks w/Dipping Sauce",
-            "Fresh Cucumber Slices",
-            "Honey Glazed Carrots",
-            "Golden Delicious Apple",
-            "Tropical Pineapple Tidbits"
-          ]
-        },
         {
           "title": "Fan Favorite",
           "items": [
@@ -1153,24 +1093,9 @@
     {
       "date": "2026-10-30",
       "items": [
-        "Chicken BBQ Pizza",
-        "Fresh Red and Green Peppers",
-        "Green Beans",
-        "Fresh Petite Banana",
-        "Strawberry Applesauce",
         "Crispy Spicy Chicken Patty Sandwich"
       ],
       "sections": [
-        {
-          "title": "Homestyle",
-          "items": [
-            "Chicken BBQ Pizza",
-            "Fresh Red and Green Peppers",
-            "Green Beans",
-            "Fresh Petite Banana",
-            "Strawberry Applesauce"
-          ]
-        },
         {
           "title": "Fan Favorite",
           "items": [
@@ -1968,8 +1893,8 @@
         "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
         "Oven Roasted Carrots",
         "Cucumbers",
-        "Cinnamon Applesauce",
         "Fresh Petite Banana",
+        "Cinnamon Applesauce",
         "Popcorn Smackers"
       ],
       "sections": [
@@ -1979,8 +1904,8 @@
             "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
             "Oven Roasted Carrots",
             "Cucumbers",
-            "Cinnamon Applesauce",
-            "Fresh Petite Banana"
+            "Fresh Petite Banana",
+            "Cinnamon Applesauce"
           ]
         },
         {
