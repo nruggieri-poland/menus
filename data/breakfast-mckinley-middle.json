@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-02T08:31:18.492342Z",
+  "generated_at": "2026-12-04T07:18:01.993610Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1246,16 +1246,16 @@
       "date": "2026-12-15",
       "items": [
         "Blueberry Snack'n Waffle",
-        "Sunrise Orange Juice",
-        "Fresh Petite Banana"
+        "Fresh Petite Banana",
+        "Sunrise Orange Juice"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Blueberry Snack'n Waffle",
-            "Sunrise Orange Juice",
-            "Fresh Petite Banana"
+            "Fresh Petite Banana",
+            "Sunrise Orange Juice"
           ]
         }
       ]
@@ -1282,16 +1282,16 @@
       "date": "2026-12-17",
       "items": [
         "Iced Donut w/Sprinkles",
-        "Fruit Punch Craisins",
-        "Apple Juice"
+        "Apple Juice",
+        "Fruit Punch Craisins"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Iced Donut w/Sprinkles",
-            "Fruit Punch Craisins",
-            "Apple Juice"
+            "Apple Juice",
+            "Fruit Punch Craisins"
           ]
         }
       ]

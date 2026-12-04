@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "lunch",
-  "generated_at": "2026-12-02T08:31:05.032278Z",
+  "generated_at": "2026-12-04T07:17:48.257743Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1922,8 +1922,8 @@
         "Chicken Fajita & Cheese Dip w/Fresh Bread",
         "Fresh Celery Sticks",
         "Seasoned Refried Beans",
-        "Golden Delicious Apple",
         "Citrusy Mandarin Oranges",
+        "Golden Delicious Apple",
         "Corn Dog Nuggets"
       ],
       "sections": [
@@ -1933,8 +1933,8 @@
             "Chicken Fajita & Cheese Dip w/Fresh Bread",
             "Fresh Celery Sticks",
             "Seasoned Refried Beans",
-            "Golden Delicious Apple",
-            "Citrusy Mandarin Oranges"
+            "Citrusy Mandarin Oranges",
+            "Golden Delicious Apple"
           ]
         },
         {
@@ -1949,8 +1949,8 @@
       "date": "2026-12-16",
       "items": [
         "Chicken Meatballs & Penne Pasta w/Fresh Bread",
-        "Seasoned Steamed Green Beans",
         "Fresh Baby Carrots",
+        "Seasoned Steamed Green Beans",
         "Golden Delicious Apple",
         "Applesauce",
         "Chicken Nuggets"
@@ -1960,8 +1960,8 @@
           "title": "Homestyle",
           "items": [
             "Chicken Meatballs & Penne Pasta w/Fresh Bread",
-            "Seasoned Steamed Green Beans",
             "Fresh Baby Carrots",
+            "Seasoned Steamed Green Beans",
             "Golden Delicious Apple",
             "Applesauce"
           ]
