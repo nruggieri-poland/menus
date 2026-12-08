@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-04T07:17:34.399379Z",
+  "generated_at": "2026-12-08T00:20:02.107087Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1300,16 +1300,16 @@
       "date": "2026-12-18",
       "items": [
         "Iced Donut w/Sprinkles",
-        "Apple Juice",
-        "Fresh Petite Banana"
+        "Fresh Petite Banana",
+        "Apple Juice"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Iced Donut w/Sprinkles",
-            "Apple Juice",
-            "Fresh Petite Banana"
+            "Fresh Petite Banana",
+            "Apple Juice"
           ]
         }
       ]
