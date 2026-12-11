@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-08T00:20:29.840434Z",
+  "generated_at": "2026-12-11T04:09:30.844089Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1281,7 +1281,7 @@
     {
       "date": "2026-12-17",
       "items": [
-        "Iced Donut w/Sprinkles",
+        "Mini Chocolate Chip French Toast",
         "Apple Juice",
         "Fruit Punch Craisins"
       ],
@@ -1289,7 +1289,7 @@
         {
           "title": "Fan Favorite",
           "items": [
-            "Iced Donut w/Sprinkles",
+            "Mini Chocolate Chip French Toast",
             "Apple Juice",
             "Fruit Punch Craisins"
           ]
@@ -1299,7 +1299,7 @@
     {
       "date": "2026-12-18",
       "items": [
-        "Mini Chocolate Chip French Toast",
+        "Iced Donut w/Sprinkles",
         "Cinnamon Applesauce",
         "Sunrise Orange Juice"
       ],
@@ -1307,7 +1307,7 @@
         {
           "title": "Fan Favorite",
           "items": [
-            "Mini Chocolate Chip French Toast",
+            "Iced Donut w/Sprinkles",
             "Cinnamon Applesauce",
             "Sunrise Orange Juice"
           ]
