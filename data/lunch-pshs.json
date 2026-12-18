@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "lunch",
-  "generated_at": "2026-12-17T17:04:06.701525Z",
+  "generated_at": "2026-12-18T18:27:29.001327Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -2005,6 +2005,557 @@
     },
     {
       "date": "2026-12-18",
+      "items": [
+        "Sausage Pizza",
+        "Seasoned Steamed Golden Corn",
+        "Fresh Red and Green Peppers",
+        "Fresh Petite Banana",
+        "Raspberry Lemonade Craisins",
+        "Grilled Cheese"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Sausage Pizza",
+            "Seasoned Steamed Golden Corn",
+            "Fresh Red and Green Peppers",
+            "Fresh Petite Banana",
+            "Raspberry Lemonade Craisins"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Grilled Cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "items": [
+        "Bosco Sticks w/Dipping Sauce",
+        "Fresh Red and Green Peppers",
+        "Seasoned Steamed Mixed Vegetables",
+        "Fresh Petite Banana",
+        "Cinnamon Applesauce",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Bosco Sticks w/Dipping Sauce",
+            "Fresh Red and Green Peppers",
+            "Seasoned Steamed Mixed Vegetables",
+            "Fresh Petite Banana",
+            "Cinnamon Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "items": [
+        "Walking Taco",
+        "Creamy Cucumber Salad",
+        "Seasoned Refried Beans",
+        "Red Delicious Apple",
+        "Citrusy Mandarin Oranges",
+        "Corn Dog"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Walking Taco",
+            "Creamy Cucumber Salad",
+            "Seasoned Refried Beans",
+            "Red Delicious Apple",
+            "Citrusy Mandarin Oranges"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "items": [
+        "Macaroni & Cheese w/ Garlic Toast",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Broccoli",
+        "Fresh Petite Banana",
+        "Fruit Punch Craisins",
+        "Chicken Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Macaroni & Cheese w/ Garlic Toast",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Broccoli",
+            "Fresh Petite Banana",
+            "Fruit Punch Craisins"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chicken Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "items": [
+        "Chicken and Vegetable Lo Mein w/ Fresh Sliced Bread",
+        "Seasoned Steamed Mixed Vegetables",
+        "Fresh Baby Carrots and Celery Sticks",
+        "Red Delicious Apple",
+        "Tropical Pineapple Tidbits",
+        "Cheeseburger on a Bun"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken and Vegetable Lo Mein w/ Fresh Sliced Bread",
+            "Seasoned Steamed Mixed Vegetables",
+            "Fresh Baby Carrots and Celery Sticks",
+            "Red Delicious Apple",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Cheeseburger on a Bun"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "items": [
+        "Jalapeno Popper Pizza",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Golden Corn",
+        "Citrusy Mandarin Oranges",
+        "Fresh Petite Banana",
+        "Breaded Chicken Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Jalapeno Popper Pizza",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Golden Corn",
+            "Citrusy Mandarin Oranges",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Breaded Chicken Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "items": [
+        "French Toast Sticks w/ 2 Sausage Patties",
+        "Cucumbers",
+        "Crispy Tater Tots",
+        "Applesauce",
+        "Golden Delicious Apple",
+        "Pepperoni Pizza"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "French Toast Sticks w/ 2 Sausage Patties",
+            "Cucumbers",
+            "Crispy Tater Tots",
+            "Applesauce",
+            "Golden Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Pepperoni Pizza"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "items": [
+        "Cheese Quesadilla w/ Salsa",
+        "Seasoned Refried Beans",
+        "Fresh Baby Carrots",
+        "Fresh Petite Banana",
+        "Red Delicious Apple",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Cheese Quesadilla w/ Salsa",
+            "Seasoned Refried Beans",
+            "Fresh Baby Carrots",
+            "Fresh Petite Banana",
+            "Red Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "items": [
+        "Chicken and Vegetable Dumplings with Ginger Dressing and Fried Rice",
+        "Seasoned Steamed Mixed Vegetables",
+        "Fresh Red and Green Peppers",
+        "Golden Delicious Apple",
+        "Citrusy Mandarin Oranges",
+        "Cheese Pizza"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken and Vegetable Dumplings with Ginger Dressing and Fried Rice",
+            "Seasoned Steamed Mixed Vegetables",
+            "Fresh Red and Green Peppers",
+            "Golden Delicious Apple",
+            "Citrusy Mandarin Oranges"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Cheese Pizza"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "items": [
+        "Meatball Hoagie",
+        "Black Bean & Corn Salad",
+        "Honey Glazed Carrots",
+        "Strawberry Applesauce",
+        "Fresh Petite Banana",
+        "Corn Dog"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Meatball Hoagie",
+            "Black Bean & Corn Salad",
+            "Honey Glazed Carrots",
+            "Strawberry Applesauce",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "items": [
+        "Buffalo Chicken Pizza",
+        "Seasoned Steamed Green Beans",
+        "Fresh Baby Carrots",
+        "Tropical Pineapple Tidbits",
+        "Golden Delicious Apple",
+        "Grilled Cheese"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Buffalo Chicken Pizza",
+            "Seasoned Steamed Green Beans",
+            "Fresh Baby Carrots",
+            "Tropical Pineapple Tidbits",
+            "Golden Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Grilled Cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "items": [
+        "Beef Burrito Bowl",
+        "Seasoned Refried Beans",
+        "Pickled Bell Peppers & Carrots",
+        "Citrusy Mandarin Oranges",
+        "Fresh Petite Banana",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Beef Burrito Bowl",
+            "Seasoned Refried Beans",
+            "Pickled Bell Peppers & Carrots",
+            "Citrusy Mandarin Oranges",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "items": [
+        "Sweet and Sour Chicken w/ Rice",
+        "Seasoned Steamed Golden Corn",
+        "Fresh Baby Carrots",
+        "Applesauce",
+        "Red Delicious Apple",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Sweet and Sour Chicken w/ Rice",
+            "Seasoned Steamed Golden Corn",
+            "Fresh Baby Carrots",
+            "Applesauce",
+            "Red Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "items": [
+        "Bosco Sticks w/Dipping Sauce",
+        "Honey Glazed Carrots",
+        "Fresh Cucumber Slices",
+        "Golden Delicious Apple",
+        "Tropical Pineapple Tidbits",
+        "Breaded Chicken Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Bosco Sticks w/Dipping Sauce",
+            "Honey Glazed Carrots",
+            "Fresh Cucumber Slices",
+            "Golden Delicious Apple",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Breaded Chicken Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "items": [
+        "Chicken BBQ Pizza",
+        "Fresh Red and Green Peppers",
+        "Green Beans",
+        "Strawberry Applesauce",
+        "Fresh Petite Banana",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken BBQ Pizza",
+            "Fresh Red and Green Peppers",
+            "Green Beans",
+            "Strawberry Applesauce",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "items": [
+        "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
+        "Oven Roasted Carrots",
+        "Cucumbers",
+        "Fresh Petite Banana",
+        "Cinnamon Applesauce",
+        "Popcorn Smackers"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
+            "Oven Roasted Carrots",
+            "Cucumbers",
+            "Fresh Petite Banana",
+            "Cinnamon Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Popcorn Smackers"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "items": [
+        "Chicken Fajita & Cheese Dip w/Fresh Bread",
+        "Fresh Celery Sticks",
+        "Seasoned Refried Beans",
+        "Citrusy Mandarin Oranges",
+        "Golden Delicious Apple",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken Fajita & Cheese Dip w/Fresh Bread",
+            "Fresh Celery Sticks",
+            "Seasoned Refried Beans",
+            "Citrusy Mandarin Oranges",
+            "Golden Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "items": [
+        "Chicken Meatballs & Penne Pasta w/Fresh Bread",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Green Beans",
+        "Golden Delicious Apple",
+        "Applesauce",
+        "Chicken Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken Meatballs & Penne Pasta w/Fresh Bread",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Green Beans",
+            "Golden Delicious Apple",
+            "Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chicken Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "items": [
+        "Teriyaki Chicken & Vegetables over Fluffy Rice",
+        "Broccoli Salad",
+        "Seasoned Steamed Mixed Vegetables",
+        "Fresh Petite Banana",
+        "Tropical Pineapple Tidbits",
+        "Corn Dog"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Teriyaki Chicken & Vegetables over Fluffy Rice",
+            "Broccoli Salad",
+            "Seasoned Steamed Mixed Vegetables",
+            "Fresh Petite Banana",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
       "items": [
         "Sausage Pizza",
         "Seasoned Steamed Golden Corn",

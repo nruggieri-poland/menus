@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-17T17:03:52.295590Z",
+  "generated_at": "2026-12-18T18:27:13.984242Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1298,6 +1298,348 @@
     },
     {
       "date": "2026-12-18",
+      "items": [
+        "Iced Donut w/Sprinkles",
+        "Fresh Petite Banana",
+        "Apple Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Iced Donut w/Sprinkles",
+            "Fresh Petite Banana",
+            "Apple Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "items": [
+        "Egg & Cheese Biscuit",
+        "Golden Delicious Apple",
+        "Sunrise Orange Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Egg & Cheese Biscuit",
+            "Golden Delicious Apple",
+            "Sunrise Orange Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "items": [
+        "Strawberry Cream Cheese Mini Bagels",
+        "Apple Juice",
+        "Raspberry Lemonade Craisins"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Strawberry Cream Cheese Mini Bagels",
+            "Apple Juice",
+            "Raspberry Lemonade Craisins"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "items": [
+        "Strawberry Pancake Puffs",
+        "Fresh Petite Banana",
+        "Sunrise Orange Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Strawberry Pancake Puffs",
+            "Fresh Petite Banana",
+            "Sunrise Orange Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "items": [
+        "Dutch Waffle",
+        "Apple Juice",
+        "Fruit Punch Craisins"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Dutch Waffle",
+            "Apple Juice",
+            "Fruit Punch Craisins"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "items": [
+        "Chocolate Banana Breakfast Smoothie with Toast",
+        "Sunrise Orange Juice",
+        "Golden Delicious Apple"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chocolate Banana Breakfast Smoothie with Toast",
+            "Sunrise Orange Juice",
+            "Golden Delicious Apple"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "items": [
+        "Mini Maple Waffles",
+        "Raspberry Lemonade Craisins",
+        "Apple Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Mini Maple Waffles",
+            "Raspberry Lemonade Craisins",
+            "Apple Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "items": [
+        "Confetti Pancakes",
+        "Fresh Petite Banana",
+        "Sunrise Orange Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Confetti Pancakes",
+            "Fresh Petite Banana",
+            "Sunrise Orange Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "items": [
+        "Blueberry Snack'n Waffle",
+        "Fruit Punch Craisins",
+        "Apple Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Blueberry Snack'n Waffle",
+            "Fruit Punch Craisins",
+            "Apple Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "items": [
+        "Mini Chocolate Chip French Toast",
+        "Sunrise Orange Juice",
+        "Cinnamon Applesauce"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Mini Chocolate Chip French Toast",
+            "Sunrise Orange Juice",
+            "Cinnamon Applesauce"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "items": [
+        "Iced Donut w/Sprinkles",
+        "Apple Juice",
+        "Golden Delicious Apple"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Iced Donut w/Sprinkles",
+            "Apple Juice",
+            "Golden Delicious Apple"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "items": [
+        "Mini Cinnamon Waffles",
+        "Cinnamon Applesauce",
+        "Apple Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Mini Cinnamon Waffles",
+            "Cinnamon Applesauce",
+            "Apple Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "items": [
+        "Strawberry Cream Cheese Mini Bagels",
+        "Sunrise Orange Juice",
+        "Raspberry Lemonade Craisins"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Strawberry Cream Cheese Mini Bagels",
+            "Sunrise Orange Juice",
+            "Raspberry Lemonade Craisins"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "items": [
+        "Strawberry Pancake Puffs",
+        "Apple Juice",
+        "Fresh Petite Banana"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Strawberry Pancake Puffs",
+            "Apple Juice",
+            "Fresh Petite Banana"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "items": [
+        "Chocolate Banana Breakfast Smoothie with Toast",
+        "Sunrise Orange Juice",
+        "Fresh Petite Banana"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chocolate Banana Breakfast Smoothie with Toast",
+            "Sunrise Orange Juice",
+            "Fresh Petite Banana"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "items": [
+        "Mini Maple Waffles",
+        "Apple Juice",
+        "Fruit Punch Craisins"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Mini Maple Waffles",
+            "Apple Juice",
+            "Fruit Punch Craisins"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "items": [
+        "Blueberry Snack'n Waffle",
+        "Fresh Petite Banana",
+        "Sunrise Orange Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Blueberry Snack'n Waffle",
+            "Fresh Petite Banana",
+            "Sunrise Orange Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "items": [
+        "Cinnamon Roll",
+        "Golden Delicious Apple",
+        "Apple Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Cinnamon Roll",
+            "Golden Delicious Apple",
+            "Apple Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "items": [
+        "Mini Chocolate Chip French Toast",
+        "Cinnamon Applesauce",
+        "Sunrise Orange Juice"
+      ],
+      "sections": [
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Mini Chocolate Chip French Toast",
+            "Cinnamon Applesauce",
+            "Sunrise Orange Juice"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
       "items": [
         "Iced Donut w/Sprinkles",
         "Fresh Petite Banana",

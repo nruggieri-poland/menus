@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "lunch",
-  "generated_at": "2026-12-17T17:04:34.863960Z",
+  "generated_at": "2026-12-18T18:27:59.651027Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1871,6 +1871,519 @@
     },
     {
       "date": "2026-12-18",
+      "items": [
+        "Cheese Pizza",
+        "Fresh Cucumber Slices",
+        "Seasoned Steamed Broccoli",
+        "Fresh Petite Banana",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Cheese Pizza",
+            "Fresh Cucumber Slices",
+            "Seasoned Steamed Broccoli",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "items": [
+        "Bosco Sticks w/Dipping Sauce",
+        "Seasoned Steamed Green Beans",
+        "Fresh Baby Carrots",
+        "Birthday Cake Applesauce",
+        "Cheeseburger on a Bun"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Bosco Sticks w/Dipping Sauce",
+            "Seasoned Steamed Green Beans",
+            "Fresh Baby Carrots",
+            "Birthday Cake Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Cheeseburger on a Bun"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "items": [
+        "Walking Taco with Beef, Cheese, Nacho Doritos & Fresh Bread",
+        "Seasoned Refried Beans",
+        "Creamy Cucumber Salad",
+        "Tropical Pineapple Tidbits",
+        "Chicken Nuggets with Fresh Bread"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Walking Taco with Beef, Cheese, Nacho Doritos & Fresh Bread",
+            "Seasoned Refried Beans",
+            "Creamy Cucumber Salad",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chicken Nuggets with Fresh Bread"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "items": [
+        "Macaroni & Cheese w/ Garlic Toast",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Peas",
+        "Fruit Punch Craisins",
+        "Breaded Chicken Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Macaroni & Cheese w/ Garlic Toast",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Peas",
+            "Fruit Punch Craisins"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Breaded Chicken Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "items": [
+        "Dutch Waffle & Chicken",
+        "Fresh Cucumber Slices",
+        "Seasoned Steamed Mixed Vegetables",
+        "Fresh Petite Banana",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Dutch Waffle & Chicken",
+            "Fresh Cucumber Slices",
+            "Seasoned Steamed Mixed Vegetables",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "items": [
+        "Cheese Pizza",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Broccoli",
+        "Strawberry Applesauce",
+        "Grilled Cheese"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Cheese Pizza",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Broccoli",
+            "Strawberry Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Grilled Cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "items": [
+        "Freshly Baked Italian Dunkers",
+        "Fresh Baby Carrots",
+        "Seasoned Steamed Green Beans",
+        "Citrusy Mandarin Oranges",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Freshly Baked Italian Dunkers",
+            "Fresh Baby Carrots",
+            "Seasoned Steamed Green Beans",
+            "Citrusy Mandarin Oranges"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "items": [
+        "Soft Beef & Cheese Tacos",
+        "Fresh Celery Sticks",
+        "Seasoned Refried Beans",
+        "Fresh Petite Banana",
+        "Chicken Nuggets with Fresh Bread"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Soft Beef & Cheese Tacos",
+            "Fresh Celery Sticks",
+            "Seasoned Refried Beans",
+            "Fresh Petite Banana"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chicken Nuggets with Fresh Bread"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "items": [
+        "Crispy Chicken Nuggets w/ Buttered Noodles",
+        "Fresh Cucumber Slices",
+        "Seasoned Steamed Carrots",
+        "Tropical Pineapple Tidbits",
+        "Crispy Spicy Chicken Patty Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Crispy Chicken Nuggets w/ Buttered Noodles",
+            "Fresh Cucumber Slices",
+            "Seasoned Steamed Carrots",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Crispy Spicy Chicken Patty Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "items": [
+        "Popcorn Chicken Bowl w/ Fresh Bread",
+        "Fresh Cucumber Slices",
+        "Seasoned Steamed Golden Corn",
+        "Red Delicious Apple",
+        "Grilled Cheese"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Popcorn Chicken Bowl w/ Fresh Bread",
+            "Fresh Cucumber Slices",
+            "Seasoned Steamed Golden Corn",
+            "Red Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Grilled Cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "items": [
+        "Cheese Pizza",
+        "Seasoned Steamed Broccoli",
+        "Fresh Baby Carrots",
+        "Applesauce",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Cheese Pizza",
+            "Seasoned Steamed Broccoli",
+            "Fresh Baby Carrots",
+            "Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "items": [
+        "Sloppy Nachos",
+        "Seasoned Refried Beans",
+        "Fresh Cucumber Slices",
+        "Tropical Pineapple Tidbits",
+        "Popcorn Smackers"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Sloppy Nachos",
+            "Seasoned Refried Beans",
+            "Fresh Cucumber Slices",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Popcorn Smackers"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "items": [
+        "Meatball Hoagie",
+        "Seasoned Steamed Green Beans",
+        "Fresh Cucumber Slices",
+        "Golden Delicious Apple",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Meatball Hoagie",
+            "Seasoned Steamed Green Beans",
+            "Fresh Cucumber Slices",
+            "Golden Delicious Apple"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "items": [
+        "Chicken Breast Tender",
+        "Fresh Baby Carrots",
+        "Baked French Fries",
+        "Raspberry Lemonade Craisins",
+        "Hamburger on Bun"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Chicken Breast Tender",
+            "Fresh Baby Carrots",
+            "Baked French Fries",
+            "Raspberry Lemonade Craisins"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Hamburger on Bun"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "items": [
+        "Cheese Pizza",
+        "Seasoned Steamed Broccoli",
+        "Fresh Red and Green Peppers",
+        "Citrusy Mandarin Oranges",
+        "Grilled Cheese"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Cheese Pizza",
+            "Seasoned Steamed Broccoli",
+            "Fresh Red and Green Peppers",
+            "Citrusy Mandarin Oranges"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Grilled Cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "items": [
+        "Pepperoni Pizza Grilled Cheese Sandwich",
+        "Fresh Cucumber Slices",
+        "Seasoned Steamed Green Beans",
+        "Cinnamon Applesauce",
+        "Popcorn Smackers"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Pepperoni Pizza Grilled Cheese Sandwich",
+            "Fresh Cucumber Slices",
+            "Seasoned Steamed Green Beans",
+            "Cinnamon Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Popcorn Smackers"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "items": [
+        "Beef Nachos w/ Cheddar Cheese & Fresh Bread",
+        "Fresh Baby Carrots",
+        "Seasoned Refried Beans",
+        "Citrusy Mandarin Oranges",
+        "Corn Dog Nuggets"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Beef Nachos w/ Cheddar Cheese & Fresh Bread",
+            "Fresh Baby Carrots",
+            "Seasoned Refried Beans",
+            "Citrusy Mandarin Oranges"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Corn Dog Nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "items": [
+        "Bosco Sticks w/Dipping Sauce",
+        "Seasoned Steamed Green Beans",
+        "Fresh Red and Green Peppers",
+        "Tropical Pineapple Tidbits",
+        "Chicken Nuggets with Fresh Bread"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Bosco Sticks w/Dipping Sauce",
+            "Seasoned Steamed Green Beans",
+            "Fresh Red and Green Peppers",
+            "Tropical Pineapple Tidbits"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Chicken Nuggets with Fresh Bread"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "items": [
+        "Bacon Cheeseburger",
+        "Fresh Baby Carrots",
+        "Baked French Fries",
+        "Blue Raspberry Applesauce",
+        "Breaded Chicken Sandwich"
+      ],
+      "sections": [
+        {
+          "title": "Homestyle",
+          "items": [
+            "Bacon Cheeseburger",
+            "Fresh Baby Carrots",
+            "Baked French Fries",
+            "Blue Raspberry Applesauce"
+          ]
+        },
+        {
+          "title": "Fan Favorite",
+          "items": [
+            "Breaded Chicken Sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
       "items": [
         "Cheese Pizza",
         "Fresh Cucumber Slices",
