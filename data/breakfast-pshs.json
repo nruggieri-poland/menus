@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-18T18:27:13.984242Z",
+  "generated_at": "2026-12-21T20:03:27.107165Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1588,16 +1588,16 @@
       "date": "2027-01-26",
       "items": [
         "Blueberry Snack'n Waffle",
-        "Fresh Petite Banana",
-        "Sunrise Orange Juice"
+        "Sunrise Orange Juice",
+        "Fresh Petite Banana"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Blueberry Snack'n Waffle",
-            "Fresh Petite Banana",
-            "Sunrise Orange Juice"
+            "Sunrise Orange Juice",
+            "Fresh Petite Banana"
           ]
         }
       ]
@@ -1606,16 +1606,16 @@
       "date": "2027-01-27",
       "items": [
         "Cinnamon Roll",
-        "Golden Delicious Apple",
-        "Apple Juice"
+        "Apple Juice",
+        "Golden Delicious Apple"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Cinnamon Roll",
-            "Golden Delicious Apple",
-            "Apple Juice"
+            "Apple Juice",
+            "Golden Delicious Apple"
           ]
         }
       ]
@@ -1642,16 +1642,16 @@
       "date": "2027-01-29",
       "items": [
         "Iced Donut w/Sprinkles",
-        "Fresh Petite Banana",
-        "Apple Juice"
+        "Apple Juice",
+        "Fresh Petite Banana"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Iced Donut w/Sprinkles",
-            "Fresh Petite Banana",
-            "Apple Juice"
+            "Apple Juice",
+            "Fresh Petite Banana"
           ]
         }
       ]

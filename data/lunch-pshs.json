@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "lunch",
-  "generated_at": "2026-12-18T18:27:29.001327Z",
+  "generated_at": "2026-12-21T20:03:40.168264Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -2444,8 +2444,8 @@
         "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
         "Oven Roasted Carrots",
         "Cucumbers",
-        "Fresh Petite Banana",
         "Cinnamon Applesauce",
+        "Fresh Petite Banana",
         "Popcorn Smackers"
       ],
       "sections": [
@@ -2455,8 +2455,8 @@
             "BBQ Pulled Pork Loaded Fries w/ Fresh Bread",
             "Oven Roasted Carrots",
             "Cucumbers",
-            "Fresh Petite Banana",
-            "Cinnamon Applesauce"
+            "Cinnamon Applesauce",
+            "Fresh Petite Banana"
           ]
         },
         {
@@ -2473,8 +2473,8 @@
         "Chicken Fajita & Cheese Dip w/Fresh Bread",
         "Fresh Celery Sticks",
         "Seasoned Refried Beans",
-        "Citrusy Mandarin Oranges",
         "Golden Delicious Apple",
+        "Citrusy Mandarin Oranges",
         "Corn Dog Nuggets"
       ],
       "sections": [
@@ -2484,8 +2484,8 @@
             "Chicken Fajita & Cheese Dip w/Fresh Bread",
             "Fresh Celery Sticks",
             "Seasoned Refried Beans",
-            "Citrusy Mandarin Oranges",
-            "Golden Delicious Apple"
+            "Golden Delicious Apple",
+            "Citrusy Mandarin Oranges"
           ]
         },
         {
@@ -2500,8 +2500,8 @@
       "date": "2027-01-27",
       "items": [
         "Chicken Meatballs & Penne Pasta w/Fresh Bread",
-        "Fresh Baby Carrots",
         "Seasoned Steamed Green Beans",
+        "Fresh Baby Carrots",
         "Golden Delicious Apple",
         "Applesauce",
         "Chicken Nuggets"
@@ -2511,8 +2511,8 @@
           "title": "Homestyle",
           "items": [
             "Chicken Meatballs & Penne Pasta w/Fresh Bread",
-            "Fresh Baby Carrots",
             "Seasoned Steamed Green Beans",
+            "Fresh Baby Carrots",
             "Golden Delicious Apple",
             "Applesauce"
           ]

@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "lunch",
-  "generated_at": "2026-12-18T18:27:59.651027Z",
+  "generated_at": "2026-12-21T20:04:06.230865Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -2359,8 +2359,8 @@
       "date": "2027-01-28",
       "items": [
         "Bacon Cheeseburger",
-        "Fresh Baby Carrots",
         "Baked French Fries",
+        "Fresh Baby Carrots",
         "Blue Raspberry Applesauce",
         "Breaded Chicken Sandwich"
       ],
@@ -2369,8 +2369,8 @@
           "title": "Homestyle",
           "items": [
             "Bacon Cheeseburger",
-            "Fresh Baby Carrots",
             "Baked French Fries",
+            "Fresh Baby Carrots",
             "Blue Raspberry Applesauce"
           ]
         },
