@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "breakfast",
-  "generated_at": "2026-12-21T20:03:53.148675Z",
+  "generated_at": "2026-12-24T17:33:17.598890Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1318,16 +1318,16 @@
       "date": "2027-01-04",
       "items": [
         "Egg & Cheese Biscuit",
-        "Sunrise Orange Juice",
-        "Golden Delicious Apple"
+        "Golden Delicious Apple",
+        "Sunrise Orange Juice"
       ],
       "sections": [
         {
           "title": "Fan Favorite",
           "items": [
             "Egg & Cheese Biscuit",
-            "Sunrise Orange Juice",
-            "Golden Delicious Apple"
+            "Golden Delicious Apple",
+            "Sunrise Orange Juice"
           ]
         }
       ]

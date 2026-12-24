@@ -2,7 +2,7 @@
   "school": "pshs",
   "display_name": "Poland Seminary High School",
   "menutype": "lunch",
-  "generated_at": "2026-12-21T20:03:40.168264Z",
+  "generated_at": "2026-12-24T17:33:04.253315Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -2036,8 +2036,8 @@
       "date": "2027-01-04",
       "items": [
         "Bosco Sticks w/Dipping Sauce",
-        "Fresh Red and Green Peppers",
         "Seasoned Steamed Mixed Vegetables",
+        "Fresh Red and Green Peppers",
         "Fresh Petite Banana",
         "Cinnamon Applesauce",
         "Crispy Spicy Chicken Patty Sandwich"
@@ -2047,8 +2047,8 @@
           "title": "Homestyle",
           "items": [
             "Bosco Sticks w/Dipping Sauce",
-            "Fresh Red and Green Peppers",
             "Seasoned Steamed Mixed Vegetables",
+            "Fresh Red and Green Peppers",
             "Fresh Petite Banana",
             "Cinnamon Applesauce"
           ]
@@ -2067,8 +2067,8 @@
         "Walking Taco",
         "Creamy Cucumber Salad",
         "Seasoned Refried Beans",
-        "Red Delicious Apple",
         "Citrusy Mandarin Oranges",
+        "Red Delicious Apple",
         "Corn Dog"
       ],
       "sections": [
@@ -2078,8 +2078,8 @@
             "Walking Taco",
             "Creamy Cucumber Salad",
             "Seasoned Refried Beans",
-            "Red Delicious Apple",
-            "Citrusy Mandarin Oranges"
+            "Citrusy Mandarin Oranges",
+            "Red Delicious Apple"
           ]
         },
         {

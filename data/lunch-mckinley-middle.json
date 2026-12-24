@@ -2,7 +2,7 @@
   "school": "mckinley-middle",
   "display_name": "McKinley/Middle School",
   "menutype": "lunch",
-  "generated_at": "2026-12-21T20:04:06.230865Z",
+  "generated_at": "2026-12-24T17:33:30.929459Z",
   "days": [
     {
       "date": "2026-08-25",
@@ -1900,8 +1900,8 @@
       "date": "2027-01-04",
       "items": [
         "Bosco Sticks w/Dipping Sauce",
-        "Seasoned Steamed Green Beans",
         "Fresh Baby Carrots",
+        "Seasoned Steamed Green Beans",
         "Birthday Cake Applesauce",
         "Cheeseburger on a Bun"
       ],
@@ -1910,8 +1910,8 @@
           "title": "Homestyle",
           "items": [
             "Bosco Sticks w/Dipping Sauce",
-            "Seasoned Steamed Green Beans",
             "Fresh Baby Carrots",
+            "Seasoned Steamed Green Beans",
             "Birthday Cake Applesauce"
           ]
         },
@@ -1927,8 +1927,8 @@
       "date": "2027-01-05",
       "items": [
         "Walking Taco with Beef, Cheese, Nacho Doritos & Fresh Bread",
-        "Seasoned Refried Beans",
         "Creamy Cucumber Salad",
+        "Seasoned Refried Beans",
         "Tropical Pineapple Tidbits",
         "Chicken Nuggets with Fresh Bread"
       ],
@@ -1937,8 +1937,8 @@
           "title": "Homestyle",
           "items": [
             "Walking Taco with Beef, Cheese, Nacho Doritos & Fresh Bread",
-            "Seasoned Refried Beans",
             "Creamy Cucumber Salad",
+            "Seasoned Refried Beans",
             "Tropical Pineapple Tidbits"
           ]
         },
